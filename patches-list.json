@@ -1,0 +1,19 @@
+{
+  "version": "1.0.5",
+  "patches": [
+    {
+      "name": "Redirect Play Services to MicroG",
+      "description": "Redirects Google Play Services permissions, actions, providers, package references, and availability checks to MicroG / GmsCore so any compatible app can use MicroG instead.",
+      "use": true,
+      "category": "Misc",
+      "compatiblePackages": null
+    },
+    {
+      "name": "Spoof install source",
+      "description": "Makes the app think it was installed from a specific store (default: Google Play).",
+      "use": false,
+      "category": "Misc",
+      "compatiblePackages": null
+    }
+  ]
+}
